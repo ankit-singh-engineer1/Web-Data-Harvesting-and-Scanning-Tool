@@ -73,7 +73,6 @@ To develop or run this project locally, you need the following environment:
 * **Package Manager**: `npm v10.9.4` (included with Node).
 * **Language Engine**: [Python](https://www.python.org/) `3.14+` for the backend crawler.
 * **Global CLI**: [Angular CLI](https://angular.io/cli) `v21.2.2` (Install via `npm install -g @angular/cli`).
-* **Styling**: SCSS (Processed via Angular's built-in build pipeline).
 
 ### 1. Frontend Deployment
 ```bash
