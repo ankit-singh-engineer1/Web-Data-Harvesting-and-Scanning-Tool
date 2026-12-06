@@ -94,5 +94,6 @@ uvicorn api:app --reload
 ---
 
 ## Comparison with Existing Tools
-<img width="830" height="710" alt="image" src="https://github.com/user-attachments/assets/b19d1b60-89f3-45fb-a142-5f2d548237f2" />
-<img width="829" height="553" alt="image" src="https://github.com/user-attachments/assets/646e15a0-302e-4ed3-bcee-e63a29405583" />
+<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/fae52afe-0947-44f8-b929-1ae1330ce72a" />
+<img width="1264" height="848" alt="image" src="https://github.com/user-attachments/assets/233a7aba-0d84-481d-9df4-66d6746fbde5" />
+
