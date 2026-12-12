@@ -54,12 +54,15 @@ The application utilizes a hybrid execution model to maximize throughput and min
 
 ### 1. Initialization
 Users provide a seed URL to begin the parallel discovery process.
-<img width="1876" alt="Start Screen" src="https://github.com/user-attachments/assets/2226ae66-61a1-4b0c-b4bc-a50a416a24db" />
+<!-- <img width="1876" alt="Start Screen" src="https://github.com/user-attachments/assets/2226ae66-61a1-4b0c-b4bc-a50a416a24db" /> -->
+<img width="1712" height="981" alt="image" src="https://github.com/user-attachments/assets/449a4b58-698c-42a6-9c64-b0304872ab45" />
 
 ### 2. Live Data Extraction
 The multithreaded engine parses the target and returns a structured link hierarchy.
-<img width="1877" alt="Results Overview" src="https://github.com/user-attachments/assets/5a755ca8-8af8-4496-a053-949bee1668d6" />
-<img width="1858" alt="Detailed Results" src="https://github.com/user-attachments/assets/a58a49aa-634d-4c78-8bf9-b2c272c3838b" />
+<img width="1652" height="985" alt="image" src="https://github.com/user-attachments/assets/35baf6ed-340d-4c6b-984a-58ca675419a1" />
+<!-- <img width="1877" alt="Results Overview" src="https://github.com/user-attachments/assets/5a755ca8-8af8-4496-a053-949bee1668d6" /> -->
+<!-- <img width="1858" alt="Detailed Results" src="https://github.com/user-attachments/assets/a58a49aa-634d-4c78-8bf9-b2c272c3838b" /> -->
+<img width="1273" height="1495" alt="web-data-harvesting-and-scanning-to vercel app_" src="https://github.com/user-attachments/assets/b45c68b9-e83b-4e1a-b646-3a9b79398371" />
 
 ---
 
